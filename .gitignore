@@ -1,0 +1,10 @@
+# Local build toolchain installed for verification only — never commit.
+.toolchain/
+local.properties
+.gradle/
+build/
+app/build/
+*.iml
+.idea/
+.DS_Store
+.kotlin/
